@@ -1,65 +1,54 @@
-<p align="center">
-  <a href="https://eakpustak.com"><img src="https://eakpustak.com/toplogo.png" width="120" alt="Eak Pustak logo" /></a>
-</p>
-
-<h1 align="center">Eak Pustak</h1>
-
-<p align="center"><b>Software engineered from screen to server</b></p>
+<h1 align="center">
+  <a href="https://eakpustak.com"><img src="https://raw.githubusercontent.com/Eakpustak/.github/main/profile/assets/hero.png" width="100%" alt="Eak Pustak. Software engineered from screen to server. Websites, mobile apps, custom software and SaaS products." /></a>
+</h1>
 
 <p align="center">
-  We design and build websites, mobile apps, custom software and SaaS products<br/>
-  for businesses, startups and institutions.
+  <a href="https://eakpustak.com"><b>Website</b></a> &nbsp;·&nbsp;
+  <a href="https://eakpustak.com/services"><b>Services</b></a> &nbsp;·&nbsp;
+  <a href="https://eakpustak.com/gurukul"><b>Gurukul USMS</b></a> &nbsp;·&nbsp;
+  <a href="https://eakpustak.com/work"><b>Work</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/company/eak-pustak/"><b>LinkedIn</b></a>
 </p>
 
-<p align="center">
-  <a href="https://eakpustak.com">Website</a> ·
-  <a href="https://eakpustak.com/services">Services</a> ·
-  <a href="https://eakpustak.com/work">Work</a> ·
-  <a href="https://eakpustak.com/contact">Start a project</a>
-</p>
-
-## Who we are
-
-Eak Pustak means "one book". We are a software company based in Nabarangpur, Odisha, India. We build software for other organisations, and products of our own.
+Eak Pustak means "one book". We are a software company based in Nabarangpur, Odisha, India. We build software for businesses, startups and institutions, and products of our own.
 
 ## What we build
 
-| Service | What it covers |
-|---|---|
-| [Website development](https://eakpustak.com/services/website-development) | Business sites, online stores and content platforms your own team can keep up to date |
-| [Mobile app development](https://eakpustak.com/services/mobile-app-development) | Android and cross-platform apps, connected to the systems behind them |
-| [Custom software development](https://eakpustak.com/services/custom-software-development) | Internal tools, dashboards and automated workflows |
-| [SaaS development](https://eakpustak.com/services/saas-development) | Multi-customer products with accounts, plans and admin tools |
+<p align="center">
+  <a href="https://eakpustak.com/services/website-development"><img src="https://raw.githubusercontent.com/Eakpustak/.github/main/profile/assets/website.png" width="49%" alt="Website development: fast sites your own team can update" /></a>
+  <a href="https://eakpustak.com/services/mobile-app-development"><img src="https://raw.githubusercontent.com/Eakpustak/.github/main/profile/assets/mobile.png" width="49%" alt="Mobile app development: Android and cross-platform apps" /></a>
+</p>
+<p align="center">
+  <a href="https://eakpustak.com/services/custom-software-development"><img src="https://raw.githubusercontent.com/Eakpustak/.github/main/profile/assets/custom.png" width="49%" alt="Custom software: tools built around the way you work" /></a>
+  <a href="https://eakpustak.com/services/saas-development"><img src="https://raw.githubusercontent.com/Eakpustak/.github/main/profile/assets/saas.png" width="49%" alt="SaaS development: one product, many customers" /></a>
+</p>
 
-## Our product: Gurukul USMS
+## Our own product: Gurukul USMS
 
-[Gurukul USMS](https://eakpustak.com/gurukul) runs a school's day in one system: attendance, timetable, fees, exams, homework and messages to parents. Parents can use the app in English, Hindi or Odia.
+<a href="https://eakpustak.com/gurukul"><img src="https://raw.githubusercontent.com/Eakpustak/.github/main/profile/assets/gurukul.png" width="100%" alt="Gurukul USMS, one system for the whole school: attendance, fees, exams, homework and messages to parents. Coming soon on Google Play." /></a>
 
-Coming soon on Google Play. Schools can [ask for an early demo](https://eakpustak.com/contact).
+Parents follow the day, teachers save time, and the office runs everything from one place. The parent app speaks English, Hindi and Odia. Schools can [ask for an early demo](https://eakpustak.com/contact).
+
+<sub>The app screens show a made-up demo school, not real students or staff.</sub>
 
 ## Selected work
 
-- [St. Luke's School, Burla](https://eakpustak.com/work/st-lukes-school-burla): a website for a CBSE school in Odisha
-- [Xarmoured](https://eakpustak.com/work/xarmoured): a website for a cybersecurity company
+<p align="center">
+  <a href="https://eakpustak.com/work/st-lukes-school-burla"><img src="https://raw.githubusercontent.com/Eakpustak/.github/main/profile/assets/st-lukes.png" width="49%" alt="St. Luke’s School, Burla: a CBSE school website" /></a>
+  <a href="https://eakpustak.com/work/xarmoured"><img src="https://raw.githubusercontent.com/Eakpustak/.github/main/profile/assets/xarmoured.png" width="49%" alt="Xarmoured: a cybersecurity company website" /></a>
+</p>
 
-## How we work
+## How a project takes shape
 
-- **Requirements first.** We ask how the work is done now before we suggest what to build.
-- **Engineering you can hand over.** Readable code, documented decisions and widely used tools.
-- **Made for the people using it.** Clear screens that work with a keyboard, a screen reader or an ordinary phone.
-- **Plain answers.** You hear early when something will cost more, take longer or is not worth doing.
-- **Privacy built in.** We collect only what the software needs.
+| 1. Discover | 2. Design | 3. Develop | 4. Deliver |
+|---|---|---|---|
+| A written scope, timeline and price | A prototype you can click through | Working versions to try along the way | Live software, with someone to call |
 
-## Tools we use
+**Tools we use:** Next.js, React, TypeScript, Node.js, PostgreSQL, Docker and Nginx.
 
-Next.js, React, TypeScript, Node.js, PostgreSQL, Docker and Nginx.
+<a href="https://eakpustak.com/contact"><img src="https://raw.githubusercontent.com/Eakpustak/.github/main/profile/assets/start.png" width="100%" alt="Have an idea worth building? Start a project." /></a>
 
-## Contact
-
-- Website: [eakpustak.com](https://eakpustak.com)
-- Email: [contact@eakpustak.com](mailto:contact@eakpustak.com)
-- LinkedIn: [Eak Pustak](https://www.linkedin.com/company/eak-pustak/)
-
----
-
-<p align="center"><sub>Eak Pustak Private Limited · Nabarangpur, Odisha, India</sub></p>
+<p align="center">
+  <a href="mailto:contact@eakpustak.com">contact@eakpustak.com</a> &nbsp;·&nbsp; <a href="https://eakpustak.com">eakpustak.com</a><br/>
+  <sub>Eak Pustak Private Limited · Nabarangpur, Odisha, India</sub>
+</p>
