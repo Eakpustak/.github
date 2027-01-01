@@ -1,72 +1,65 @@
-# EAK PUSTAK
-
 <p align="center">
-  <img src="https://placehold.co/180x180/111827/FFFFFF?text=EAK+PUSTAK" width="120" alt="EAK PUSTAK Logo" />
+  <a href="https://eakpustak.com"><img src="https://eakpustak.com/toplogo.png" width="120" alt="Eak Pustak logo" /></a>
 </p>
 
-<h3 align="center">Building Technology That Moves Education Forward.</h3>
+<h1 align="center">Eak Pustak</h1>
+
+<p align="center"><b>Software engineered from screen to server</b></p>
 
 <p align="center">
-  We build digital products, intelligent systems, and practical technology solutions to make education and business operations simpler, smarter, and more accessible.
+  We design and build websites, mobile apps, custom software and SaaS products<br/>
+  for businesses, startups and institutions.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Focus-Education%20Technology-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Engineering-Innovation-purple?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Approach-Open%20%26%20Practical-green?style=for-the-badge" />
+  <a href="https://eakpustak.com">Website</a> ·
+  <a href="https://eakpustak.com/services">Services</a> ·
+  <a href="https://eakpustak.com/work">Work</a> ·
+  <a href="https://eakpustak.com/contact">Start a project</a>
 </p>
 
----
+## Who we are
 
-## Who We Are
+Eak Pustak means "one book". We are a software company based in Nabarangpur, Odisha, India. We build software for other organisations, and products of our own.
 
-**EAK PUSTAK** is a technology-driven initiative focused on transforming how educational institutions and businesses operate.
+## What we build
 
-We combine software engineering, automation, and thoughtful product design to solve real-world problems.
-
-We believe technology should not make things more complicated. It should make meaningful work easier.
-
-## What We're Building
-
-| Domain | What We Do |
+| Service | What it covers |
 |---|---|
-| 🎓 Education Technology | Digital learning and examination solutions |
-| 🏫 School Management | Websites, ERP systems, and institutional tools |
-| ⚙️ Business Automation | Streamlining everyday operational workflows |
-| 💻 Software Engineering | Building scalable, maintainable applications |
-| 🔐 Infrastructure & Security | Reliable deployments and secure systems |
+| [Website development](https://eakpustak.com/services/website-development) | Business sites, online stores and content platforms your own team can keep up to date |
+| [Mobile app development](https://eakpustak.com/services/mobile-app-development) | Android and cross-platform apps, connected to the systems behind them |
+| [Custom software development](https://eakpustak.com/services/custom-software-development) | Internal tools, dashboards and automated workflows |
+| [SaaS development](https://eakpustak.com/services/saas-development) | Multi-customer products with accounts, plans and admin tools |
 
-## Our Engineering Philosophy
+## Our product: Gurukul USMS
 
-- **Build for real problems.** Technology must solve something meaningful.
-- **Keep it practical.** Simplicity beats unnecessary complexity.
-- **Think long-term.** Build systems that can grow.
-- **Security matters.** Reliability and security belong in the design.
-- **Keep improving.** Every product is an opportunity to do better.
+[Gurukul USMS](https://eakpustak.com/gurukul) runs a school's day in one system: attendance, timetable, fees, exams, homework and messages to parents. Parents can use the app in English, Hindi or Odia.
 
-## Technology Stack
+Coming soon on Google Play. Schools can [ask for an early demo](https://eakpustak.com/contact).
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,typescript,nodejs,python,postgres,docker,linux,nginx,git,github&perline=6" />
-</p>
+## Selected work
 
-*Our technology choices evolve with the requirements of each project.*
+- [St. Luke's School, Burla](https://eakpustak.com/work/st-lukes-school-burla): a website for a CBSE school in Odisha
+- [Xarmoured](https://eakpustak.com/work/xarmoured): a website for a cybersecurity company
 
-## Our Projects
+## How we work
 
-We are continuously developing and improving products across education, business operations, and technology infrastructure.
+- **Requirements first.** We ask how the work is done now before we suggest what to build.
+- **Engineering you can hand over.** Readable code, documented decisions and widely used tools.
+- **Made for the people using it.** Clear screens that work with a keyboard, a screen reader or an ordinary phone.
+- **Plain answers.** You hear early when something will cost more, take longer or is not worth doing.
+- **Privacy built in.** We collect only what the software needs.
 
-Explore our repositories to see what we're building.
+## Tools we use
 
-## Connect With Us
+Next.js, React, TypeScript, Node.js, PostgreSQL, Docker and Nginx.
 
-- 🌐 Website: [EAK PUSTAK](https://eakpustak.com)
-- 💻 GitHub: [EAK PUSTAK](https://github.com/Eakpustak)
+## Contact
+
+- Website: [eakpustak.com](https://eakpustak.com)
+- Email: [contact@eakpustak.com](mailto:contact@eakpustak.com)
+- LinkedIn: [Eak Pustak](https://www.linkedin.com/company/eak-pustak/)
 
 ---
 
-<p align="center">
-  <b>Ideas into Products. Technology into Impact.</b>
-  <br/>
-  Building what comes next.
-</p>
+<p align="center"><sub>Eak Pustak Private Limited · Nabarangpur, Odisha, India</sub></p>
